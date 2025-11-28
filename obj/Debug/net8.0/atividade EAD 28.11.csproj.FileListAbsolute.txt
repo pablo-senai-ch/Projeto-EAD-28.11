@@ -1,0 +1,14 @@
+C:\Users\486568624\Documents\atividade EAD 28.11\bin\Debug\net8.0\atividade EAD 28.11.exe
+C:\Users\486568624\Documents\atividade EAD 28.11\bin\Debug\net8.0\atividade EAD 28.11.deps.json
+C:\Users\486568624\Documents\atividade EAD 28.11\bin\Debug\net8.0\atividade EAD 28.11.runtimeconfig.json
+C:\Users\486568624\Documents\atividade EAD 28.11\bin\Debug\net8.0\atividade EAD 28.11.dll
+C:\Users\486568624\Documents\atividade EAD 28.11\bin\Debug\net8.0\atividade EAD 28.11.pdb
+C:\Users\486568624\Documents\atividade EAD 28.11\obj\Debug\net8.0\atividade EAD 28.11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\486568624\Documents\atividade EAD 28.11\obj\Debug\net8.0\atividade EAD 28.11.AssemblyInfoInputs.cache
+C:\Users\486568624\Documents\atividade EAD 28.11\obj\Debug\net8.0\atividade EAD 28.11.AssemblyInfo.cs
+C:\Users\486568624\Documents\atividade EAD 28.11\obj\Debug\net8.0\atividade EAD 28.11.csproj.CoreCompileInputs.cache
+C:\Users\486568624\Documents\atividade EAD 28.11\obj\Debug\net8.0\atividade EAD 28.11.dll
+C:\Users\486568624\Documents\atividade EAD 28.11\obj\Debug\net8.0\refint\atividade EAD 28.11.dll
+C:\Users\486568624\Documents\atividade EAD 28.11\obj\Debug\net8.0\atividade EAD 28.11.pdb
+C:\Users\486568624\Documents\atividade EAD 28.11\obj\Debug\net8.0\atividade EAD 28.11.genruntimeconfig.cache
+C:\Users\486568624\Documents\atividade EAD 28.11\obj\Debug\net8.0\ref\atividade EAD 28.11.dll
